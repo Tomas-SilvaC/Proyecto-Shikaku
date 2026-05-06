@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Shikaku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Shikaku Solver</h1>
+
+<div class="controls">
+    <label>Filas: <input type="number" id="rows" value="5"></label>
+    <label>Columnas: <input type="number" id="cols" value="5"></label>
+    <button onclick="createGrid()">Crear</button>
+    <button onclick="solve()">Resolver</button>
+    <button onclick="resetGrid()">Reiniciar</button>
+</div>
+
+<div id="grid"></div>
+
+<script src="solver.js"></script>
+</body>
+</html>
